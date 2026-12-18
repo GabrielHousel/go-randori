@@ -11,3 +11,25 @@ Go Randori is programmed in TypeScript using the React Library and is tested usi
 - Works offline after the first load
 - Autosaves your game
 - Synthesized sound effects
+
+## Architecture
+
+
+```
+src/
+  engine/        Game logic
+  ui/
+    components/  Board and settings
+    hooks/
+    persistence.ts   autosave to localStorage
+  audio/         
+  test/          Shared test helpers
+tests/e2e/       Playwright tests
+```
+
+The engine has no browser dependencies, and the rules are unit tested headlessly.
+
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
